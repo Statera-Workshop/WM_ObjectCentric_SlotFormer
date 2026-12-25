@@ -20,6 +20,7 @@
 - Verdict: **fail** - not better than the reference
 - 5-step roll-out pixel MSE: **0.0302** (reference: 0.0299)
 - Training loss, first 10 % -> last 10 % of steps: 0.09337 -> 3e-05
+- Re-check with 10x training steps: **fail** - 5-step roll-out pixel MSE = 0.0302 (reference 0.0299)
 - Our setup is a small, simplified benchmark with a fixed budget and no tuning (see the docstring of the
   script in `code/`), so the cause may be our simplification rather than the method.
 
